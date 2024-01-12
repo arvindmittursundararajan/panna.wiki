@@ -1,120 +1,110 @@
-== Paññā Platform Development Details ==
+= Paññā Platform Development Details =
 
-=== Introduction ===
-The Paññā platform aims to create a secure and empowering space for Autistic individuals, parents, and caregivers. This platform is designed to foster information exchange, learning, and community engagement. The innovative chatbot within Paññā addresses queries and provides vital support to caregivers and the broader autism community.
+== Introduction ==
+The primary objective of the '''Paññā platform''' is to establish a secure and empowering space for Autistic individuals, parents, and caregivers. The platform is designed to facilitate information exchange, learning, and engagement within the autism community. Paññā's innovative chatbot addresses queries and provides a supportive environment for caregivers and the entire autism community.
 
-=== Platform Architecture ===
+== Platform Architecture ==
 
-==== Client Module ====
-The '''Client Module''' serves as the user-facing component of the Paññā platform, providing an interactive and supportive environment. It comprises several integral components:
+=== Client Module ===
+The '''Client Module''' is the user-facing component, providing an interactive and supportive environment.
 
-===== Chat Application and Client Interface =====
-The Chat Application and Client Interface form the backbone of user engagement. It includes:
-* '''Chat Module:''' Enabling users to interact with Paññā's chatbot, addressing queries related to autism, caregiving, and various topics within the autism community.
-* '''Caching Module:''' A crucial element that optimizes the usage of tokens in the Large Language Model (LLM). By caching queries, brains for each use case, and relevant information, Paññā reduces latency and enhances the overall user experience.
+==== Chat Application and Client Interface ====
+- '''Chat Module:''' Enables users to interact with Paññā's chatbot, addressing queries related to autism and caregiving.
+- '''Caching Module:''' A crucial element that optimizes token usage in the Large Language Model (LLM), reducing latency.
 
-===== Usage Analytics, Logs, and Traces =====
-To maintain transparency and track user interactions, the platform captures:
-* '''Usage Analytics:''' Providing insights into user behavior, preferences, and trends. This data is instrumental in refining the platform's features and content.
-* '''Logs and Traces:''' Detailed records of various logs generated during user interactions. These logs contribute to troubleshooting, improving system performance, and ensuring a smooth user experience.
+==== Usage Analytics, Logs, and Traces ====
+- '''Usage Analytics:''' Provides insights into user behavior, preferences, and trends.
+- '''Logs and Traces:''' Detailed records aiding troubleshooting and system performance improvement.
 
-===== Influencer Module =====
-The Influencer Module is designed to enhance community engagement and collaboration. It includes features such as:
-* '''Community Building:''' Fostering connections among users, influencers, and stakeholders within the autism community.
-* '''Content Sharing:''' Facilitating the sharing of valuable information, success stories, and resources to empower and support community members.
+==== Influencer Module ====
+- '''Community Building:''' Fosters connections among users, influencers, and stakeholders.
+- '''Content Sharing:''' Facilitates sharing of valuable information and resources.
 
-==== Admin Module ====
-While the Client Module caters to user interactions, the '''Admin Module''' is responsible for managing the backend processes and ensuring the platform's integrity. It includes:
+=== Admin Module ===
+While the Client Module caters to user interactions, the '''Admin Module''' manages backend processes and ensures platform integrity.
 
-===== Admin Application and Admin Interface =====
-The Admin Application and Admin Interface offer tools for administrators to oversee and enhance the platform's functionality. This includes:
-* '''Training Module:''' Providing a centralized platform for curating and updating the knowledge base, enabling continuous improvement of the chatbot's responses.
-* '''Content Moderation Module:''' Implementing measures to ensure the content shared aligns with community guidelines and standards.
-* '''User Adoption and Tracking Signups:''' Monitoring user adoption rates and tracking new signups to assess the platform's outreach and effectiveness.
+==== Admin Application and Admin Interface ====
+- '''Training Module:''' Centralized platform for curating and updating the knowledge base.
+- '''Content Moderation Module:''' Implements measures to ensure shared content aligns with community guidelines.
+- '''User Adoption and Tracking Signups:''' Monitors user adoption rates and tracks new signups.
 
-These modules collectively contribute to the development, maintenance, and improvement of the Paññā platform, fostering an inclusive and supportive space for the autism community.
+== Key Milestones in Platform Development ==
 
-=== Key Milestones in Platform Development ===
+=== 1. Setup a Backend / Large Language Model (LLM) Instance (Client Module) ===
+- Select a pre-trained LLM like you.com or preplxiity for robust understanding and generation capabilities.
 
-==== 1. Setup a Backend / Large Language Model (LLM) Instance (Client Module) ====
-* Select a pre-trained LLM such as you.com or preplxiity.
-* Models like GPT-3 or GPT-4 are chosen for their robust understanding and generation capabilities.
+=== 2. Building a Training Interface (Admin Module) ===
+- Set up a training platform on [https://autism.x10.mx autism.x10.mx].
+- Identify Data in six areas called categories: [https://autism.x10.mx/main.php# Behaviour and Sensory], [https://autism.x10.mx/main.php# Speech & Language], [https://autism.x10.mx/main.php# Special Education], [https://autism.x10.mx/main.php# Social Interactions], [https://autism.x10.mx/main.php# Academic Achievement], [https://autism.x10.mx/main.php# Anxiety and Emotional Regulation], [https://autism.x10.mx/main.php# Independence and Daily Living], [https://autism.x10.mx/main.php# Health and Well Being].
+- Create topics and subtopics, storing success stories and information against each.
 
-==== 2. Building a Training Interface (Admin Module) ====
-* Set up a training platform on [autism.x10.mx](https://autism.x10.mx).
-* Identify data in six areas called categories, including [Behaviour and Sensory](https://autism.x10.mx/main.php#), [Speech & Language](https://autism.x10.mx/main.php#), and others.
-* Create topics and subtopics, storing success stories and information against each. This includes text, audio recordings, URLs, and video links.
+=== 3. Building a Scraping Platform (Admin Module) ===
+- Gather data from platforms like Quora, TeacherPayTeacher, and K5Learning to enrich the knowledge base.
 
-==== 3. Building a Scraping Platform (Admin Module) ====
-* Gather data from platforms like Quora, TeacherPayTeacher, and K5Learning for enriching the knowledge base.
+=== 4. Real-time Search (Client Module) ===
+- Integrate with Metaphor and Serper (Google Search API scraping) for real-time content search.
+- Utilize API for embeddings-based search and support traditional Google-style keyword search.
+- Perform research, generate comprehensive reports, and summarize news articles.
 
-==== 4. Real-time Search (Client Module) ====
-* Integrate with Metaphor and Serper (Google Search API scraping) for real-time content search.
-* Utilize API for embeddings-based search and support traditional Google-style keyword search.
-* Perform research, generate comprehensive reports, and summarize news articles.
+=== 5. Generate Embeddings and Store in Vector Database (Client Module) ===
+- Generate embeddings for all content in the training module, extract content, and store in a vector database.
+- Ability to use multiple vector databases and rotate keys to save on costs.
 
-==== 5. Generate Embeddings and Store in Vector Database (Client Module) ====
-* Generate embeddings for all content in the training module, extract content, and store in a vector database.
-* Ability to use multiple vector databases and rotate keys to save on costs.
+=== 6. Retrieval of Data, Summarizing, Annotation, and Reporting (Client Module) ===
+- Extract data, combine with annotations, and generate comprehensive results.
 
-==== 6. Retrieval of Data, Summarizing, Annotation, and Reporting (Client Module) ====
-* Extract data, combine with annotations, and generate comprehensive results.
+=== 7. Building a Content Moderation Engine (Admin Module) ===
+- Apply moderation filters in the Message Moderation Engine at the space level, categorized based on personal identification details.
+- Detect and take action on details like gender, birth date, personal email, fax number, and personal mobile number to ensure compliance and security.
 
-==== 7. Building a Content Moderation Engine (Admin Module) ====
-* Apply moderation filters in the Message Moderation Engine at the space level, categorized based on personal identification details.
-* Detect and take action on details like gender, birth date, personal email, fax number, and personal mobile number to ensure compliance and security.
+=== 8. Building a Caching Interface (Client Module) ===
+- Implement GPTCache to store LLM responses, reducing token usage, improving performance, and optimizing costs.
 
-==== 8. Building a Caching Interface (Client Module) ====
-* Implement GPTCache to store LLM responses, reducing token usage, improving performance, and optimizing costs.
+=== 9. Building a Chat Interface (Client Module) ===
+- Create a chat interface allowing users to ask queries through text or voice, switch between manual and automated chat, ask follow-up questions, and seek solutions from other members.
 
-==== 9. Building a Chat Interface (Client Module) ====
-* Create a chat interface allowing users to ask queries through text or voice, switch between manual and automated chat, ask follow-up questions, and seek solutions from other members.
+=== 10. Fine-tuning of Data to Generate Proper Insights and Results (Client Module) ===
+- Fine-tune the RAG model for specific tasks like question answering, summarization, or content generation with the dataset.
 
-==== 10. Fine-tuning of Data to Generate Proper Insights and Results (Client Module) ====
-* Fine-tune the RAG model for specific tasks like question answering, summarization, or content generation with the dataset.
+=== 11. Scalability and Deployment ===
+- Ensure the RAG model is scalable and can handle a growing user base.
+- Determine deployment approach, including hosting client code, databases, infrastructure, and potential partnerships.
 
-==== 11. Scalability and Deployment ====
-* Ensure the RAG model is scalable and can handle a growing user base.
-* Determine deployment approach, including hosting client code, databases, infrastructure, and potential partnerships.
+=== 12. Monitoring and Maintenance ===
+- Implement continuous monitoring, tracking metrics such as total requests, tokens, and costs to ensure the RAG model provides accurate and up-to-date information.
+- Collect telemetry data like Total Requests, Total Tokens, and Total Cost for different timeframes to facilitate effective maintenance.
 
-==== 12. Monitoring and Maintenance ====
-* Implement continuous monitoring, tracking metrics such as total requests, tokens, and costs to ensure the RAG model provides accurate and up-to-date information.
-* Collect telemetry data like Total Requests, Total Tokens, and Total Cost for different timeframes to facilitate effective maintenance.
+=== 13. Consent Management - Getting Consent from Users (Client Module) ===
+- Implement a robust consent management system to ensure compliance with privacy regulations and gather explicit consent from users.
 
-==== 13. Consent Management - getting consent from users (Client Module) ====
-Implement a robust consent management system to ensure compliance with privacy regulations and gather explicit consent from users.
+=== 14. KPI Capture from Users (Client Module) ===
+- Capture Key Performance Indicators (KPIs) from user interactions to measure and analyze the platform's effectiveness and user engagement.
 
-==== 14. KPI Capture from Users (Client Module) ====
-Capture Key Performance Indicators (KPIs) from user interactions to measure and analyze the platform's effectiveness and user engagement.
+=== 15. Login and Authentication - Integrating to Google, Facebook, Other Login Options (Client Module) ===
+- Integrate login and authentication mechanisms, including options for Google, Facebook, and other login providers, to enhance user convenience and security.
 
-==== 15. Login and Authentication - integrating to google, facebook, other login options (Client Module) ====
-Integrate login and authentication mechanisms, including options for Google, Facebook, and other login providers, to enhance user convenience and security.
+=== 16. Building a Personas Feature (Client Module) ===
+- Develop personas such as therapists, NGOs, etc., allowing other professionals to use the platform and addressing specific challenges for different user categories.
 
-==== 16. Building a Personas Feature (Client Module) ====
-Develop personas such as therapists, NGOs, etc., allowing other professionals to use the platform and addressing specific challenges for different user categories.
+=== 17. Advertisement and Monetization - Monetization/Ads Model ===
+- Explore and implement a monetization model, including advertising strategies, to make the Paññā platform a profitable venture.
+- Develop a strategy for effective monetization while ensuring the platform's mission and user experience remain central.
 
-==== 17. Advertisement and Monetization - monetization/ads model ====
-Explore and implement a monetization model, including advertising strategies, to make the Paññā platform a profitable venture. Develop a strategy for effective monetization while ensuring the platform's mission and user experience remain central.
+=== 18. Integration with Copilot (Experience Enhancement) ===
+- Explore the integration of Copilot to help users ask the right questions on the Paññā platform.
 
-==== 18. Integration with Copilot (Experience Enhancement) ====
-Explore the integration of Copilot to help users ask the right questions in Paññā platform.
+=== 19. Building a Mobile App for Easy Usage (Client Module) ===
+- Develop a mobile application to provide users with convenient and easy access to the Paññā platform, ensuring a seamless user experience on mobile devices.
 
-==== 19. Building a Mobile App for Easy Usage (Client Module) ====
-Develop a mobile application to provide users with convenient and easy access to the Paññā platform, ensuring a seamless user experience on mobile devices.
+=== 20. Implementing Legal Framework ===
+- Develop and implement comprehensive Terms and Conditions outlining user rights, responsibilities, and platform usage guidelines.
+- Ensure compliance with relevant privacy and data protection regulations.
 
-==== 20. Implementing Legal Framework ====
-* Develop and implement comprehensive Terms and Conditions outlining user rights, responsibilities, and platform usage guidelines.
-* Ensure compliance with relevant privacy and data protection regulations.
+=== 21. Storing and Managing Information ===
+- Establish secure protocols for storing user data, ensuring confidentiality and compliance with data protection laws.
+- Implement encryption and access controls to safeguard sensitive information.
 
-==== 21. Storing and Managing Information ====
-* Establish secure protocols for storing user data, ensuring confidentiality and compliance with data protection laws.
-* Implement encryption and access controls to safeguard sensitive information.
-
-==== 22. Capturing Legal Rights for Autistic Individuals ====
-* Incorporate features to capture and respect legal rights specific to autistic individuals.
-* Collaborate with legal experts and advocacy groups to ensure the platform's alignment with legal frameworks supporting the rights of autistic individuals.
-
-
-
-
+=== 22. Capturing Legal Rights for Autistic Individuals ===
+- Incorporate features to capture and respect legal rights specific to autistic individuals.
+- Collaborate with legal experts and advocacy groups to ensure the platform's alignment with legal frameworks supporting the rights of autistic individuals.
 
