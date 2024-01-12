@@ -1,0 +1,2 @@
+**# Paññā ** revolutionizes support for Autistic individuals and caregivers with an innovative chatbot. Our mission is to create a secure space for Autistic voices, parents, and caregivers to exchange information, learn, and engage. Paññā aims to be the premier platform, fostering safety, empowerment, and a new world of expression for Autistic individuals. Our chatbot addresses queries, providing a supportive environment for caregivers and the entire autism community.
+
