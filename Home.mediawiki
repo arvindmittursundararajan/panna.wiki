@@ -1,35 +1,32 @@
-Certainly! Here's the provided information formatted in Markdown for a wiki:
+== Paññā Platform Development Details ==
 
-```markdown
-# Paññā Platform Development Details
-
-## Introduction
+=== Introduction ===
 The Paññā platform aims to create a secure and empowering space for Autistic individuals, parents, and caregivers. This platform is designed to foster information exchange, learning, and community engagement. The innovative chatbot within Paññā addresses queries and provides vital support to caregivers and the broader autism community.
 
-## Platform Architecture
+=== Platform Architecture ===
 
-== Client Module ==
+==== Client Module ====
 The '''Client Module''' serves as the user-facing component of the Paññā platform, providing an interactive and supportive environment. It comprises several integral components:
 
-=== Chat Application and Client Interface ===
+===== Chat Application and Client Interface =====
 The Chat Application and Client Interface form the backbone of user engagement. It includes:
 * '''Chat Module:''' Enabling users to interact with Paññā's chatbot, addressing queries related to autism, caregiving, and various topics within the autism community.
 * '''Caching Module:''' A crucial element that optimizes the usage of tokens in the Large Language Model (LLM). By caching queries, brains for each use case, and relevant information, Paññā reduces latency and enhances the overall user experience.
 
-=== Usage Analytics, Logs, and Traces ===
+===== Usage Analytics, Logs, and Traces =====
 To maintain transparency and track user interactions, the platform captures:
 * '''Usage Analytics:''' Providing insights into user behavior, preferences, and trends. This data is instrumental in refining the platform's features and content.
 * '''Logs and Traces:''' Detailed records of various logs generated during user interactions. These logs contribute to troubleshooting, improving system performance, and ensuring a smooth user experience.
 
-=== Influencer Module ===
+===== Influencer Module =====
 The Influencer Module is designed to enhance community engagement and collaboration. It includes features such as:
 * '''Community Building:''' Fostering connections among users, influencers, and stakeholders within the autism community.
 * '''Content Sharing:''' Facilitating the sharing of valuable information, success stories, and resources to empower and support community members.
 
-== Admin Module ==
+==== Admin Module ====
 While the Client Module caters to user interactions, the '''Admin Module''' is responsible for managing the backend processes and ensuring the platform's integrity. It includes:
 
-=== Admin Application and Admin Interface ===
+===== Admin Application and Admin Interface =====
 The Admin Application and Admin Interface offer tools for administrators to oversee and enhance the platform's functionality. This includes:
 * '''Training Module:''' Providing a centralized platform for curating and updating the knowledge base, enabling continuous improvement of the chatbot's responses.
 * '''Content Moderation Module:''' Implementing measures to ensure the content shared aligns with community guidelines and standards.
@@ -37,49 +34,49 @@ The Admin Application and Admin Interface offer tools for administrators to over
 
 These modules collectively contribute to the development, maintenance, and improvement of the Paññā platform, fostering an inclusive and supportive space for the autism community.
 
-## Key Milestones in Platform Development
+=== Key Milestones in Platform Development ===
 
-### 1. Setup a Backend / Large Language Model (LLM) Instance (Client Module)
-- Select a pre-trained LLM such as you.com or preplxiity.
-- Models like GPT-3 or GPT-4 are chosen for their robust understanding and generation capabilities.
+==== 1. Setup a Backend / Large Language Model (LLM) Instance (Client Module) ====
+* Select a pre-trained LLM such as you.com or preplxiity.
+* Models like GPT-3 or GPT-4 are chosen for their robust understanding and generation capabilities.
 
-### 2. Building a Training Interface (Admin Module)
-- Set up a training platform on [autism.x10.mx](https://autism.x10.mx).
-- Identify data in six areas called categories, including [Behaviour and Sensory](https://autism.x10.mx/main.php#), [Speech & Language](https://autism.x10.mx/main.php#), and others.
-- Create topics and subtopics, storing success stories and information against each. This includes text, audio recordings, URLs, and video links.
+==== 2. Building a Training Interface (Admin Module) ====
+* Set up a training platform on [autism.x10.mx](https://autism.x10.mx).
+* Identify data in six areas called categories, including [Behaviour and Sensory](https://autism.x10.mx/main.php#), [Speech & Language](https://autism.x10.mx/main.php#), and others.
+* Create topics and subtopics, storing success stories and information against each. This includes text, audio recordings, URLs, and video links.
 
-### 3. Building a Scraping Platform (Admin Module)
-- Gather data from platforms like Quora, TeacherPayTeacher, and K5Learning for enriching the knowledge base.
+==== 3. Building a Scraping Platform (Admin Module) ====
+* Gather data from platforms like Quora, TeacherPayTeacher, and K5Learning for enriching the knowledge base.
 
-### 4. Real-time Search (Client Module)
-- Integrate with Metaphor and Serper (Google Search API scraping) for real-time content search.
-- Utilize API for embeddings-based search and support traditional Google-style keyword search.
-- Perform research, generate comprehensive reports, and summarize news articles.
+==== 4. Real-time Search (Client Module) ====
+* Integrate with Metaphor and Serper (Google Search API scraping) for real-time content search.
+* Utilize API for embeddings-based search and support traditional Google-style keyword search.
+* Perform research, generate comprehensive reports, and summarize news articles.
 
-### 5. Generate Embeddings and Store in Vector Database (Client Module)
-- Generate embeddings for all content in the training module, extract content, and store in a vector database.
-- Ability to use multiple vector databases and rotate keys to save on costs.
+==== 5. Generate Embeddings and Store in Vector Database (Client Module) ====
+* Generate embeddings for all content in the training module, extract content, and store in a vector database.
+* Ability to use multiple vector databases and rotate keys to save on costs.
 
-### 6. Retrieval of Data, Summarizing, Annotation, and Reporting (Client Module)
-- Extract data, combine with annotations, and generate comprehensive results.
+==== 6. Retrieval of Data, Summarizing, Annotation, and Reporting (Client Module) ====
+* Extract data, combine with annotations, and generate comprehensive results.
 
-### 7. Building a Content Moderation Engine (Admin Module)
-- Apply moderation filters in the Message Moderation Engine at the space level, categorized based on personal identification details.
-- Detect and take action on details like gender, birth date, personal email, fax number, and personal mobile number to ensure compliance and security.
+==== 7. Building a Content Moderation Engine (Admin Module) ====
+* Apply moderation filters in the Message Moderation Engine at the space level, categorized based on personal identification details.
+* Detect and take action on details like gender, birth date, personal email, fax number, and personal mobile number to ensure compliance and security.
 
-### 8. Building a Caching Interface (Client Module)
-- Implement GPTCache to store LLM responses, reducing token usage, improving performance, and optimizing costs.
+==== 8. Building a Caching Interface (Client Module) ====
+* Implement GPTCache to store LLM responses, reducing token usage, improving performance, and optimizing costs.
 
-### 9. Building a Chat Interface (Client Module)
-- Create a chat interface allowing users to ask queries through text or voice, switch between manual and automated chat, ask follow-up questions, and seek solutions from other members.
+==== 9. Building a Chat Interface (Client Module) ====
+* Create a chat interface allowing users to ask queries through text or voice, switch between manual and automated chat, ask follow-up questions, and seek solutions from other members.
 
-### 10. Fine-tuning of Data to Generate Proper Insights and Results (Client Module)
-- Fine-tune the RAG model for specific tasks like question answering, summarization, or content generation with the dataset.
+==== 10. Fine-tuning of Data to Generate Proper Insights and Results (Client Module) ====
+* Fine-tune the RAG model for specific tasks like question answering, summarization, or content generation with the dataset.
 
-### 11. Scalability and Deployment
-- Ensure the RAG model is scalable and can handle a growing user base.
-- Determine deployment approach, including hosting client code, databases, infrastructure, and potential partnerships.
+==== 11. Scalability and Deployment ====
+* Ensure the RAG model is scalable and can handle a growing user base.
+* Determine deployment approach, including hosting client code, databases, infrastructure, and potential partnerships.
 
-### 12. Monitoring and Maintenance
-- Implement continuous monitoring, tracking metrics such as total requests, tokens, and costs to ensure the RAG model provides accurate and up-to-date information.
-- Collect telemetry data like Total Requests, Total Tokens, and Total Cost for different timeframes to facilitate effective maintenance
+==== 12. Monitoring and Maintenance ====
+* Implement continuous monitoring, tracking metrics such as total requests, tokens, and costs to ensure the RAG model provides accurate and up-to-date information.
+* Collect telemetry data like Total Requests, Total Tokens, and Total Cost for different timeframes to facilitate effective maintenance.
