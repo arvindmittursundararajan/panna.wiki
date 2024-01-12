@@ -80,3 +80,24 @@ These modules collectively contribute to the development, maintenance, and impro
 ==== 12. Monitoring and Maintenance ====
 * Implement continuous monitoring, tracking metrics such as total requests, tokens, and costs to ensure the RAG model provides accurate and up-to-date information.
 * Collect telemetry data like Total Requests, Total Tokens, and Total Cost for different timeframes to facilitate effective maintenance.
+
+==== 13. Consent Management - getting consent from users (Client Module) ====
+Implement a robust consent management system to ensure compliance with privacy regulations and gather explicit consent from users.
+
+==== 14. KPI Capture from Users (Client Module) ====
+Capture Key Performance Indicators (KPIs) from user interactions to measure and analyze the platform's effectiveness and user engagement.
+
+==== 15. Login and Authentication - integrating to google, facebook, other login options (Client Module) ====
+Integrate login and authentication mechanisms, including options for Google, Facebook, and other login providers, to enhance user convenience and security.
+
+==== 16. Building a Personas Feature (Client Module) ====
+Develop personas such as therapists, NGOs, etc., allowing other professionals to use the platform and addressing specific challenges for different user categories.
+
+==== 17. Advertisement and Monetization - monetization/ads model ====
+Explore and implement a monetization model, including advertising strategies, to make the Paññā platform a profitable venture. Develop a strategy for effective monetization while ensuring the platform's mission and user experience remain central.
+
+==== 18. Integration with GitHub Copilot (Development Enhancement) ====
+Explore the integration of GitHub Copilot to enhance the efficiency of code development and collaboration within the Paññā platform.
+
+==== 19. Building a Mobile App for Easy Usage (Client Module) ====
+Develop a mobile application to provide users with convenient and easy access to the Paññā platform, ensuring a seamless user experience on mobile devices.
