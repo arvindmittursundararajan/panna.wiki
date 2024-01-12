@@ -8,15 +8,34 @@ The Paññā platform aims to create a secure and empowering space for Autistic 
 
 ## Platform Architecture
 
-### 1. Client Module
-The **Client Module** comprises:
-- *Chat Application and Client Interface:* Includes a chat module, caching module (saving tokens in LLM by caching queries), brains for each use case, and the ability to retrieve based on the brain.
-- *Usage Analytics, Logs, and Traces:* Captures various logs generated during platform interactions.
-- *Influencer Module:* Enhances community engagement.
+== Client Module ==
+The '''Client Module''' serves as the user-facing component of the Paññā platform, providing an interactive and supportive environment. It comprises several integral components:
 
-### 2. Admin Module
-The **Admin Module** consists of:
-- *Admin Application and Admin Interface:* Encompasses a Training module, content moderation module, and user adoption tracking for signups.
+=== Chat Application and Client Interface ===
+The Chat Application and Client Interface form the backbone of user engagement. It includes:
+* '''Chat Module:''' Enabling users to interact with Paññā's chatbot, addressing queries related to autism, caregiving, and various topics within the autism community.
+* '''Caching Module:''' A crucial element that optimizes the usage of tokens in the Large Language Model (LLM). By caching queries, brains for each use case, and relevant information, Paññā reduces latency and enhances the overall user experience.
+
+=== Usage Analytics, Logs, and Traces ===
+To maintain transparency and track user interactions, the platform captures:
+* '''Usage Analytics:''' Providing insights into user behavior, preferences, and trends. This data is instrumental in refining the platform's features and content.
+* '''Logs and Traces:''' Detailed records of various logs generated during user interactions. These logs contribute to troubleshooting, improving system performance, and ensuring a smooth user experience.
+
+=== Influencer Module ===
+The Influencer Module is designed to enhance community engagement and collaboration. It includes features such as:
+* '''Community Building:''' Fostering connections among users, influencers, and stakeholders within the autism community.
+* '''Content Sharing:''' Facilitating the sharing of valuable information, success stories, and resources to empower and support community members.
+
+== Admin Module ==
+While the Client Module caters to user interactions, the '''Admin Module''' is responsible for managing the backend processes and ensuring the platform's integrity. It includes:
+
+=== Admin Application and Admin Interface ===
+The Admin Application and Admin Interface offer tools for administrators to oversee and enhance the platform's functionality. This includes:
+* '''Training Module:''' Providing a centralized platform for curating and updating the knowledge base, enabling continuous improvement of the chatbot's responses.
+* '''Content Moderation Module:''' Implementing measures to ensure the content shared aligns with community guidelines and standards.
+* '''User Adoption and Tracking Signups:''' Monitoring user adoption rates and tracking new signups to assess the platform's outreach and effectiveness.
+
+These modules collectively contribute to the development, maintenance, and improvement of the Paññā platform, fostering an inclusive and supportive space for the autism community.
 
 ## Key Milestones in Platform Development
 
