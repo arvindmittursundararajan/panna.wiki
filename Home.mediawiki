@@ -96,8 +96,8 @@ Develop personas such as therapists, NGOs, etc., allowing other professionals to
 ==== 17. Advertisement and Monetization - monetization/ads model ====
 Explore and implement a monetization model, including advertising strategies, to make the Paññā platform a profitable venture. Develop a strategy for effective monetization while ensuring the platform's mission and user experience remain central.
 
-==== 18. Integration with GitHub Copilot (Development Enhancement) ====
-Explore the integration of GitHub Copilot to enhance the efficiency of code development and collaboration within the Paññā platform.
+==== 18. Integration with Copilot (Experience Enhancement) ====
+Explore the integration of Copilot to help users ask the right questions in Paññā platform.
 
 ==== 19. Building a Mobile App for Easy Usage (Client Module) ====
 Develop a mobile application to provide users with convenient and easy access to the Paññā platform, ensuring a seamless user experience on mobile devices.
