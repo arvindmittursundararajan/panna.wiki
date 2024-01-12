@@ -62,13 +62,24 @@ Facilitating the sharing of valuable information and resources, the Content Shar
 
 The Client Module, with its intricate components, contributes significantly to the overall development and maintenance of the Paññā platform, creating an inclusive and supportive space for the autism community.
 
-=== Admin Module ===
-While the Client Module caters to user interactions, the '''Admin Module''' manages backend processes and ensures platform integrity.
+== Paññā Platform: Admin Module ==
 
-==== Admin Application and Admin Interface ====
-- '''Training Module:''' Centralized platform for curating and updating the knowledge base.
-- '''Content Moderation Module:''' Implements measures to ensure shared content aligns with community guidelines.
-- '''User Adoption and Tracking Signups:''' Monitors user adoption rates and tracks new signups.
+While the Client Module focuses on user interactions, the Admin Module takes charge of managing backend processes, ensuring the integrity of the Paññā platform.
+
+=== Admin Application and Admin Interface ===
+
+Within the Admin Application and Admin Interface, integral tools are provided for administrators to enhance the platform's functionality:
+
+==== Data Collection & Training Module ====
+Functioning as a centralized platform, the Data Collection Module is dedicated to curating and updating the knowledge base. This pivotal component enables continuous improvement of Paññā's chatbot responses by staying abreast of evolving information.
+
+==== Content Moderation Module ====
+The Content Moderation Module is designed to implement measures ensuring that shared content aligns with the established community guidelines and standards. By actively moderating content, it maintains the quality and appropriateness of information circulating within the platform.
+
+==== User Adoption and Tracking Signups ====
+In the realm of community growth, the User Adoption and Tracking Signups feature plays a crucial role. This component of the Admin Module monitors user adoption rates and meticulously tracks new signups. The data collected provides valuable insights into the platform's outreach and effectiveness, aiding in strategic decision-making.
+
+The Admin Module's robust components collectively contribute to the development, maintenance, and improvement of the Paññā platform. By overseeing backend processes, it ensures the platform remains a reliable and integral resource for the autism community.
 
 == Key Milestones in Platform Development ==
 
