@@ -142,6 +142,7 @@ The Admin Module's robust components collectively contribute to the development,
 === 17. Advertisement and Monetization - Monetization/Ads Model ===
 - Explore and implement a monetization model, including advertising strategies, to make the Paññā platform a profitable venture.
 - Develop a strategy for effective monetization while ensuring the platform's mission and user experience remain central.
+- Explore and integrate first-party advertisements (Phase 3) with pixel integration. This can be part of a monetization strategy while maintaining user privacy and delivering targeted content.
 
 === 18. Integration with Copilot (Experience Enhancement) ===
 - Explore the integration of Copilot to help users ask the right questions on the Paññā platform.
@@ -199,9 +200,6 @@ Implement a feature (Phase 1) that allows users to switch to a human chat interf
 
 === 35. While chatting with Human hide identity ===
 Ensure user privacy by implementing a feature that hides user identities while they are engaged in a conversation with a human. This adds an extra layer of confidentiality to user interactions.
-
-=== 36. 1st party advertisement (Phase 3) pixel integration ===
-Explore and integrate first-party advertisements (Phase 3) with pixel integration. This can be part of a monetization strategy while maintaining user privacy and delivering targeted content.
 
 === 37. Email notification (mass) - Phase 3 ===
 Implement mass email notification functionality (Phase 3) to keep users informed about important updates, events, or community activities. This enhances user engagement and communication.
